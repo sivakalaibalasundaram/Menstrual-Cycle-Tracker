@@ -51,7 +51,7 @@ class GeminiService {
   }
 
   Future<String> _generateWithFallback(String prompt) async {
-    const apiKey = "AIzaSyC-h629TX5CSl5ma7K9fbiQJSJ00P-3vv0";
+    const apiKey = "";
     
     for (final modelName in _models) {
       try {
@@ -79,7 +79,7 @@ class GeminiService {
 
   // Chat Support
   Future<String> continueChat(List<Content> history, String message) async {
-    const apiKey = "AIzaSyC-h629TX5CSl5ma7K9fbiQJSJ00P-3vv0";
+    const apiKey = "";
     
     // Construct the full content for this turn
     // Ideally we use startChat() but to support our robust fallback loop (switching models mid-stream),
