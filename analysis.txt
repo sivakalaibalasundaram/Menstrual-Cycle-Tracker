@@ -1,0 +1,14 @@
+Analyzing mensurationcycle...                                   
+
+   info - Don't invoke 'print' in production code - lib\core\services\auth_service.dart:39:7 - avoid_print
+warning - The value of the field '_averageCycleLength' isn't used - lib\core\services\cycle_calculator.dart:4:20 - unused_field
+warning - The value of the field '_lutealPhaseLength' isn't used - lib\core\services\cycle_calculator.dart:5:20 - unused_field
+   info - Don't invoke 'print' in production code - lib\core\services\gemini_service.dart:69:11 - avoid_print
+   info - Don't invoke 'print' in production code - lib\core\services\gemini_service.dart:73:9 - avoid_print
+warning - Unused import: 'package:intl/intl.dart' - lib\features\home\dashboard_screen.dart:3:8 - unused_import
+warning - Unused import: '../../core/models/user_health_data.dart' - lib\features\home\dashboard_screen.dart:6:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\home\dashboard_screen.dart:142:54 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\features\profile\profile_setup_screen.dart:65:45 - use_build_context_synchronously
+   info - Statements in an if should be enclosed in a block - lib\features\profile\profile_setup_screen.dart:148:52 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\features\profile\profile_setup_screen.dart:149:32 - curly_braces_in_flow_control_structures
+
